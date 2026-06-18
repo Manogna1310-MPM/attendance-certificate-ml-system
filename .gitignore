@@ -1,0 +1,24 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local editor/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private mentor Zoom exports and processed real-student outputs
+data/raw_zoom/
+outputs/mentor_sample/
+
+# Generated outputs can be recreated by running the scripts.
+# Keep these out of GitHub if you want the repo to stay code-focused.
+outputs/
+
+# Allow folder placeholders if you add them later.
+!outputs/.gitkeep
+!data/.gitkeep
